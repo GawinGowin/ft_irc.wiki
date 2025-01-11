@@ -21,10 +21,59 @@ GitHub上でプルリクエストを作成する。
 - デフォルトブランチへのマージにはPull Requestが必須になっており、push -f は禁止されています。
 
 # コード規範
-何かいいのがあったら教えて
+clang-formatを使用
+- 設定ファイル：`.clang-format`
+
+## インストール
+```sh
+sudo apt-get install clang-format
+```
+
+参照：https://clang.llvm.org/docs/ClangFormat.html
 
 # ディレクトリ構成について
-WIP
+```
+.
+├── cmd
+│   └── ft_irc/          # プログラムのエントリーポイント
+├── Makefile
+├── pkg                  # エントリポイント以外のコード
+│   ├── application      # アプリケーションのビジネスロジック
+│   ├── domain           # ドメインモデル
+│   ├── infra            # インフラストラクチャ層
+│   └── interface        # インターフェース層
+├── tests/               # テストコード
+├── tools                # ツールや参考のコード
+│   └── bircd            # 配布されたIRCサーバーのコード
+├── .github
+│   └── workflows        # Github Actions
+└── .vscode              # Visual Studio Codeの設定ファイル
+    ├── extensions.json  # 推奨拡張機能
+    ├── launch.json      # デバッグ設定
+    ├── settings.json    # プロジェクト設定
+    └── tasks.json       # タスク設定
+```
 
 # CI/CDについて
-WIP
+## テストCI
+- GitHub Actionsを使用
+- テストの実行は、ルートの`Makefile`にて`make test`で実行可能
+- テストフレームワーク: gtest
+  - インストールは基本的に不要
+  - `make test`の過程で、gtestも自動的に`build/`ディレクトリにインストール&ビルドされるため
+  - ただし、テストコード作成時、gtestのヘッダファイルの参照にジャンプできない
+
+グローバルインストールの方法
+```sh
+git clone https://github.com/google/googletest.git
+cd googletest
+mkdir build
+cd build
+cmake ..
+make
+make install
+```
+
+## ドキュメント生成
+Doxygenを使用してドキュメントを生成し、GitHub Pagesで公開します。
+https://gawingowin.github.io/ft_irc/
