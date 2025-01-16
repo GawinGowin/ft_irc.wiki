@@ -74,6 +74,14 @@ make
 make install
 ```
 
+## Formatter CI
+Pull Requestによって更新されたファイルのうち、C系のファイルを対象にclang-formatによるフォーマットチェックが行われる。<br>
+違反しているファイルがあったらCIが失敗する。
+
+![image](https://github.com/user-attachments/assets/63260702-e37c-4fb3-bc09-810d58825669)
+
+このように、該当するファイルに関してはPR上でのコメントにて教えてくれる。
+
 ## ドキュメント生成
 Doxygenを使用してドキュメントを生成し、GitHub Pagesで公開します。
 https://gawingowin.github.io/ft_irc/
