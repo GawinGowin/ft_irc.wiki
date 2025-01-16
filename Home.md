@@ -83,5 +83,5 @@ Pull Requestによって更新されたファイルのうち、C系のファイ�
 このように、該当するファイルに関してはPR上でのコメントにて教えてくれる。
 
 ## ドキュメント生成
-Doxygenを使用してドキュメントを生成し、GitHub Pagesで公開します。
+Doxygenを使用してドキュメントを生成し、GitHub Pagesで公開する。
 https://gawingowin.github.io/ft_irc/
