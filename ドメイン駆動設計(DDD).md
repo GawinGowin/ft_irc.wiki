@@ -217,3 +217,19 @@ namespace Domain.Orders
         ) {}
     }
     ```
+
+# Interfaceの命名に関して
+例: アグリゲート(クラス: Server)の場合
+
+1. 永続化に特化した場合
+* IServerRepository
+* ServerRepositoryInterface
+* ServerPersistence
+2. 操作管理や振る舞いを抽象化する場合
+* IServerManager
+* ServerService
+* ServerHandler
+3. 状態の読み出しやクエリ用のインターフェース
+* IServerQuery
+* ServerReader
+* ServerView
