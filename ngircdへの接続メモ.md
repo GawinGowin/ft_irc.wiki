@@ -44,7 +44,7 @@ ERROR :Server going down
 ***
 
 設定
-```
+```ini
 $ vi /etc/ngircd/ngircd.conf
 #
 # This is a sample configuration file for the ngIRCd IRC daemon, which must
