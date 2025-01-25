@@ -75,7 +75,7 @@ make install
 ```
 
 ## Formatter CI
-Pull Requestによって更新されたファイルのうち、C系のファイルを対象にclang-formatによるフォーマットチェックが行われる。<br>
+Pull Requestによって更新されたファイルのうち、C系のファイルを対象にclang-formatによるフォーマットチェックが行われる。
 違反しているファイルがあったらCIが失敗する。
 
 ## ドキュメント生成
