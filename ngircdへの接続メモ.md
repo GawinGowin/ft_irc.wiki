@@ -1,3 +1,4 @@
+# ngircdへの接続メモ
 https://qiita.com/yutaka-tanaka/items/b91c142915ec8359c7e7
 
 ```sh
