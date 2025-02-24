@@ -1,5 +1,4 @@
-# Documentation {#mainpage}
-
+# Home
 Welcome to the ft_irc wiki!
 
 # 変更を加えるとき
